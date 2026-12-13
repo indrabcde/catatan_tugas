@@ -1,6 +1,0 @@
-{
-  "name": "Catat Tugas",
-  "description": "Aplikasi pencatatan tugas kuliah dan mata kuliah berbasis database lokal Room.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
