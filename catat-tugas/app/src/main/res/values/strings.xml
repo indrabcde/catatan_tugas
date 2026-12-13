@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Catat Tugas</string>
+    <string name="tab_tugas">Tugas</string>
+    <string name="tab_matkul">Mata Kuliah</string>
+    <string name="filter_semua">Semua</string>
+    <string name="filter_belum">Belum</string>
+    <string name="filter_selesai">Selesai</string>
+    <string name="empty_tugas_title">Belum ada tugas kuliah</string>
+    <string name="empty_tugas_subtitle">Catat tugas dan tenggat waktumu agar tidak ada yang terlewat.</string>
+    <string name="empty_matkul_title">Belum ada mata kuliah</string>
+    <string name="empty_matkul_subtitle">Tambahkan daftar mata kuliah untuk mengelompokkan tugasmu.</string>
+    <string name="btn_tambah_tugas">Tambah Tugas</string>
+    <string name="btn_tambah_matkul">Tambah Mata Kuliah</string>
+    <string name="btn_simpan">Simpan</string>
+    <string name="btn_batal">Batal</string>
+    <string name="btn_hapus">Hapus</string>
+    <string name="cd_tambah_tugas">Tambah tugas baru</string>
+    <string name="cd_tambah_matkul">Tambah mata kuliah baru</string>
+    <string name="cd_edit">Ubah</string>
+    <string name="cd_hapus">Hapus</string>
+    <string name="cd_pilih_tanggal">Pilih tanggal tenggat</string>
+    <string name="cd_ilustrasi_kosong">Ilustrasi buku catatan dan meja belajar</string>
+</resources>
