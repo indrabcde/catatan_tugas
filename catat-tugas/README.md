@@ -1,4 +1,3 @@
-
 Run Locally
 Prerequisites:  Android Studio
 1.Open Android Studio
@@ -7,3 +6,18 @@ Prerequisites:  Android Studio
 4.Create a file named .env in the project directory and set GEMINI_API_KEY in that file to your Gemini API key (see .env.example for an example)
 5.Remove this line from the app's build.gradle.kts file: signingConfig = signingConfigs.getByName("debugConfig")
 6.Run the app on an emulator or physical device
+
+
+
+# GEMINI_API_KEY: Required for Gemini AI API calls.
+# This is a placeholder key.
+# AI Studio automatically injects this at runtime from user secrets.
+# Users configure this via the Secrets panel in the AI Studio UI.
+# IMPORTANT: Uncomment the line below if your app uses the Gemini API.
+# If left commented out, the key will NOT be packaged in the APK.
+# GEMINI_API_KEY=MY_GEMINI_API_KEY
+
+
+
+
+
